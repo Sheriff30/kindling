@@ -1,0 +1,160 @@
+{
+  "app": {
+    "name": "Kindling",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "notification": "Notification",
+    "page": "Page {page}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page",
+    "failed": "That didn’t save. Check your connection and try again.",
+    "loadFailed": "We couldn’t load your habits."
+  },
+  "nav": {
+    "main": "Main menu",
+    "open": "Open the menu",
+    "settings": "Settings",
+    "today": "Today"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "signOut": "Sign out",
+    "guest": "Guest",
+    "leaveDemo": "Leave the demo"
+  },
+  "landing": {
+    "title": "Small habits, big fire",
+    "text": "Kindling turns every day you keep a promise to yourself into one more stick on the fire.",
+    "try": "Light one now",
+    "feed": "Go on, feed it",
+    "grow": {
+      "title": "A flame you would hate to see go out",
+      "d1": "a spark",
+      "d7": "it holds",
+      "d21": "it keeps you warm",
+      "d60": "you can’t remember life without it"
+    },
+    "points": {
+      "weeks": {
+        "title": "Not everything is daily",
+        "text": "Set three days a week and Kindling counts weeks, so a rest day never costs you a streak."
+      },
+      "late": {
+        "title": "Forgot to mark it?",
+        "text": "Go back to any day of the week, or any day of the year, and mark it. Nobody is checking."
+      },
+      "year": {
+        "title": "The whole year at a glance",
+        "text": "Every habit has a map of its days. The gaps matter less than you think."
+      }
+    },
+    "end": "What will you do today?"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "badEmail": "Enter a valid email address.",
+    "noPassword": "Enter your password.",
+    "noName": "Enter a name.",
+    "shortPassword": "Use at least {count} characters.",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back. Sign in to continue.",
+      "submit": "Sign in",
+      "forgot": "Forgot your password?",
+      "new": "New here?",
+      "invalid": "The email or password is incorrect.",
+      "failed": "We couldn’t sign you in. Check your connection and try again."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check {email} for a link to confirm your account, then sign in.",
+      "weak": "That password is too easy to guess. Try a longer one.",
+      "failed": "We couldn’t create your account. Check your connection and try again."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account for {email}, a link is on its way.",
+      "failed": "We couldn’t send the link. Check your connection and try again.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password",
+      "failed": "This link has expired or was already used. Ask for a new one.",
+      "again": "Send a new link"
+    }
+  },
+  "settings": {
+    "text": "How the app looks and reads.",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "demo": {
+    "title": "Demo",
+    "open": "Try the demo, no account needed",
+    "banner": "This is a demo only you can see.",
+    "loading": "Setting up your demo…",
+    "failed": "The demo couldn’t start",
+    "failedText": "Check your connection and try again."
+  },
+  "today": {
+    "days": "Which day",
+    "done": "{done} of {all} done",
+    "all": "All of it. The fire is roaring.",
+    "emptyTitle": "No fire yet",
+    "emptyText": "Add one small thing you want to do every day, or a few days a week."
+  },
+  "streak": {
+    "none": "Not lit yet",
+    "days": "No days | {count} day | {count} days",
+    "weeks": "No weeks | {count} week | {count} weeks",
+    "times": "Never | {count} time | {count} times",
+    "week": "{done} of {goal} this week"
+  },
+  "habit": {
+    "add": "New habit",
+    "edit": "Change the habit",
+    "name": "What will you do?",
+    "example": "Read ten pages",
+    "noName": "Say what it is.",
+    "goal": "Days a week",
+    "daily": "Every day",
+    "weekly": "Never | {count} day a week | {count} days a week",
+    "colour": "Flame",
+    "colourOf": "Flame {n}",
+    "save": "Save the habit",
+    "remove": "Delete the habit",
+    "ask": "Put out {name}?",
+    "askText": "Its days go with it, and can’t come back.",
+    "confirm": "Put it out",
+    "goneTitle": "No such habit"
+  },
+  "stats": {
+    "now": "Going now",
+    "best": "Best ever",
+    "total": "Done in all",
+    "year": "The last twelve months",
+    "hint": "Press a day you forgot to mark."
+  }
+}

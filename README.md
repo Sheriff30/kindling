@@ -2,7 +2,7 @@
 
 A habit tracker drawn as a fire. Every day you do the thing, its flame grows; keep it up and it becomes a bonfire.
 
-**Live:** https://LIVE
+**Live:** https://kindling-pink.vercel.app
 
 ## What it does
 

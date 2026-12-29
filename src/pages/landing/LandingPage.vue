@@ -6,6 +6,7 @@ import { RouterLink } from 'vue-router';
 import AppLogo from '@/components/shared/AppLogo.vue';
 import FlameArt from '@/components/shared/FlameArt.vue';
 import LanguageToggle from '@/components/shared/LanguageToggle.vue';
+import MadeBy from '@/components/shared/MadeBy.vue';
 import ThemeToggle from '@/components/shared/ThemeToggle.vue';
 import { AppButton } from '@/components/ui';
 import { useTitle } from '@/composables/useTitle';
@@ -101,5 +102,6 @@ const done = computed(() => week.value.filter(Boolean).length);
         </AppButton>
       </section>
     </main>
+    <MadeBy />
   </div>
 </template>
